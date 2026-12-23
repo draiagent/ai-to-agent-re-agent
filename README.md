@@ -60,6 +60,17 @@
 - [貢獻規範](CONTRIBUTING.md)
 - [授權狀態](LICENSE)
 
+## VAE 系列專案
+
+| Repository | 核心定位 | 解決問題 |
+|---|---|---|
+| [ai-to-agent-vae](https://github.com/draiagent/ai-to-agent-vae) | VAE 核心方法論 | 如何設計 Agent 工程？ |
+| [ai-to-agent-vae-framework](https://github.com/draiagent/ai-to-agent-vae-framework) | VAE 通用工程框架 | 如何建立完整工程架構？ |
+| [ai-to-agent-vae-hybrid](https://github.com/draiagent/ai-to-agent-vae-hybrid) | VAE 混合式協作工程 | 如何實現雲地互補與資源配置？ |
+| [ai-to-agent-osd](https://github.com/draiagent/ai-to-agent-osd) | 多 Agent 協作決策模型 | 如何選擇協作模式？ |
+| [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
+| [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
+
 ## 版本與後續維護
 
 方法論 V1.0 對應發布版本 1.0.0，預定 tag 為 v1.0.0。六步與四個核心動作固定；後續僅依已確認需求修正文案、排版與一致性，不預告未實作功能。
