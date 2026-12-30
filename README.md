@@ -71,6 +71,7 @@
 | [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
 | [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
 | [ai-to-agent-vae-playbook](https://github.com/draiagent/ai-to-agent-vae-playbook) | VAE 專案啟動手冊 | 如何啟動專案，並把經驗留給下次？ |
+| [ai-to-agent-van](https://github.com/draiagent/ai-to-agent-van) | Agent 公司治理網路 | 一人公司如何用一支手機交辦、追蹤並驗收各部門的工作？ |
 
 ## 版本與後續維護
 
